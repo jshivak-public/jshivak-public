@@ -21,4 +21,4 @@ C · C++ · Python · SystemVerilog · VHDL · ROS 2 · Linux · Vivado · OpenC
 | [Sign Quest](https://github.com/jshivak-public/Sign-Quest-Demo-1) | Computer vision, machine learning |
 
 ## Connect
-[Engineering Portfolio](INSERT_PORTFOLIO_URL) · [LinkedIn](INSERT_LINKEDIN_URL)
+[Engineering Portfolio](https://james-shivak-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/james-shivak/)
